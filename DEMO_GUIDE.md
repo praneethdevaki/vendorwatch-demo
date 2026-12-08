@@ -18,12 +18,12 @@ If either fails, fix that before anything else.
 |---|---|---|
 | 0:00 | "Vendors change their APIs and teams find out when customers break." | Show empty dashboard and the VEN backlog |
 | 0:25 | "One instruction." | Prompt: `Use vendor-change-triage to check all vendor docs` |
-| 1:00 | "DealPipe breaks four actions. Here are the files and lines." | Show the table |
-| 1:30 | "LedgerBooks only added an optional field, so it stays quiet." | Point at "No action" |
+| 1:00 | "HubSpot retiring v1 OAuth breaks three actions. Here are the files and lines." | Show the table |
+| 1:30 | "QuickBooks only added a new API, so it stays quiet." | Point at "No action" |
 | 1:50 | "Nothing is created without me." | Approve the ticket |
 | 2:20 | "Ticket, owner context and revenue at risk." | Open Jira, then dashboard |
 | 2:40 | "Run it again: no duplicates." | Prompt: `Check the vendor docs again` |
 
 ## Before each rehearsal
-Run `python scripts/impact.py reset` and delete the tickets labelled `vc-DP-001` and `vc-SS-001`.
+Run `python scripts/impact.py reset` and delete the tickets labelled `vc-HS-001` and `vc-SF-001`.
 Record one clean run as a backup video.

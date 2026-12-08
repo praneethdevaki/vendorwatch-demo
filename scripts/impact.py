@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Deterministic impact sizing so the demo numbers are the same every run.
 
-  impact.py assess --change-id DP-001 --vendor dealpipe --type breaking \
-      --deadline 2027-01-15 --summary "..." --endpoint "GET /v1/deals" [--endpoint ...]
-  impact.py set-ticket --change-id DP-001 --key VEN-6
+  impact.py assess --change-id HS-001 --vendor hubspot --type breaking \
+      --deadline 2027-02-16 --summary "..." --endpoint "POST /oauth/v1/token" [--endpoint ...]
+  impact.py set-ticket --change-id HS-001 --key VEN-6
   impact.py reset
 """
 import argparse, ast, html, json, sys
@@ -67,7 +67,7 @@ def assess(a):
         priority, status, arr_risk = "None", "No action", 0
     else:
         arr_risk = arr
-        priority = ("P1" if (days is not None and days <= 60 and arr >= 200000)
+        priority = ("P1" if (days is not None and days <= 90 and arr >= 200000)
                     else "P2" if arr >= 50000 else "P3")
         status = "Needs ticket" if actions else "Not used"
 
