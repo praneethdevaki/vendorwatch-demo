@@ -1,0 +1,6 @@
+Issue Id,Issue Type,Summary,Description,Priority,Labels,Parent
+1,Epic,Vendor API change management,Catch vendor API changes before they break customer workflows.,High,vendorwatch,
+2,Task,Add retry handling to LedgerBooks invoice actions,Existing backlog item.,Medium,vendorwatch,1
+3,Task,Document connector versioning rules,Decide when to add a v2 action instead of editing in place.,Medium,vendorwatch,1
+4,Task,ShopStream product list: support pagination,Existing backlog item.,Low,vendorwatch,1
+5,Task,Review usage dashboard fields with support team,Existing backlog item.,Low,vendorwatch,1
